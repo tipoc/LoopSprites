@@ -11,6 +11,14 @@ are a single reference image of a character, an action label, one of the 8 isome
 directions and a rendering style. The output is a 16-frame, 128×128 cycle whose last frame
 flows into the first without a seam.
 
+![Loop seams: ground truth, ours, AnimateDiff-style, AnimateDiff-style + cross-fade](docs/media/loop_seam_comparison.gif)
+
+*Held-out clips with the largest seams of the AnimateDiff-style baseline. Rows, top to
+bottom: ground truth, ours (periodic), AnimateDiff-style, AnimateDiff-style + cross-fade.
+The red border marks the first frame after the loop wraps. The bars under each clip show
+the 16 frame-to-frame steps; the wrap step is red. The animation is made with
+[`paper/make_compare_video.py`](paper/make_compare_video.py).*
+
 ## Key idea
 
 All temporal layers of the video diffusion model are **periodic**:

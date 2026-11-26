@@ -31,3 +31,10 @@ paper/main.pdf
 paper/refs.bib
 paper/figs/
 paper/submission/
+
+# elsarticle class files and anonymized-build helpers (manuscript stays private)
+paper/elsarticle.cls
+paper/elsarticle-num.bst
+paper/anon.tex
+paper/make_anon_source.py
+paper/*.pdf
