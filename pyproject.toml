@@ -1,0 +1,43 @@
+[project]
+name = "loopsprites"
+version = "0.0.1"
+description = "Seamless looping sprite animation generation with time-periodic 3D convolutions"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "torch>=2.7",
+    "torchvision",
+    "diffusers>=0.32",
+    "transformers",
+    "accelerate",
+    "safetensors",
+    "einops",
+    "omegaconf",
+    "numpy",
+    "pillow",
+    "imageio[ffmpeg]",
+    "tqdm",
+    "tensorboard",
+    "openexr>=3.5.4",
+]
+
+[dependency-groups]
+dev = ["pytest", "ipykernel", "matplotlib"]
+
+[tool.uv]
+package = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
+torchvision = { index = "pytorch-cu128" }
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/loopsprites"]

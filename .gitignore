@@ -1,0 +1,33 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+data/processed/
+runs/
+*.ckpt
+*.safetensors
+*.blend1
+.ipynb_checkpoints/
+
+# LaTeX build files
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.bbl
+paper/*.blg
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.spl
+
+# data (rendered from Mixamo motion: not redistributable) and local tooling state
+data/
+logs/
+.omc/
+**/.omc/
+
+# manuscript: kept out of the public repo until the paper is submitted
+paper/main.tex
+paper/main.pdf
+paper/refs.bib
+paper/figs/
+paper/submission/
